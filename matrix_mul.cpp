@@ -3,6 +3,7 @@
 using namespace std;
 
 int main() {
+    cout<<"THis is Demo Code";
     int row1, col1, row2, col2;
     cin >> row1 >> col1;
     vector<vector<int>> mat1(row1, vector<int>(col1));
